@@ -31,7 +31,7 @@ export default function JoinMeeting({ onJoin }: JoinMeetingProps) {
     setError("")
 
     try {
-      const socketUrl = process.env.NEXT_PUBLIC_SOCKET_URL || "http://localhost:3001"
+      const socketUrl = process.env.NEXT_PUBLIC_SOCKET_URL || "https://audio-calling-server.vercel.app/"
       const socket = io(socketUrl, {
         reconnection: true,
         reconnectionDelay: 1000,
